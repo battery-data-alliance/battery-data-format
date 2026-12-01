@@ -75,6 +75,7 @@ docs/examples/in/ingest/example_raw_data_collection/nacr32140mp10/**
 # Coding agents
 *claude*
 *gemini*
+*repomix*
 *agents*
 *codex*
 .agent/
