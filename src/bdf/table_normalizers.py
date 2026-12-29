@@ -911,7 +911,7 @@ MACCOR = TableNormalizer(
 
 NEWARE = TableNormalizer(
     test_time_second=(
-        Syn(hdr="Total Time", assumed=True, normalization=RelativeTimeNormalization(formats=_NEWARE_DT_FMTS)),
+        Syn(hdr="Total Time", assumed=True, normalization=ElapsedTimeNormalization()),
         Syn(hdr="Total Time({unit})"),
         Syn(hdr="Test Time({unit})", assumed=True),
         Syn(hdr="TotalTime({unit})", assumed=True),
